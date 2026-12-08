@@ -1,3 +1,4 @@
+# dsa-install-touch: 用于在 fork 中重新注册工作流
 name: 每日股票分析
 
 on:
